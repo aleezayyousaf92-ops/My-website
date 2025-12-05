@@ -1,0 +1,379 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Spark MUN ’25 — Unite · Debate · Resolve</title>
+  <meta name="description" content="Spark MUN ’25 — NCBA&E, Lahore — 25-27 December 2025. Pakistani-focused committees, beginner friendly, inclusive delegation experience." />
+  <style>
+    :root{
+      --accent:#ff6b35;
+      --dark:#0f1724;
+      --muted:#6b7280;
+      --card:#fff;
+      --maxw:1100px;
+      --radius:12px;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial;line-height:1.45;background:linear-gradient(180deg,#f7fafc,#eef2f6);color:var(--dark)}
+    a{color:var(--accent);text-decoration:none}
+    .container{max-width:var(--maxw);margin:0 auto;padding:26px}
+    header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0}
+    .logo{display:flex;align-items:center;gap:12px}
+    .logo .mark{width:52px;height:52px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#ff9f1c);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:800}
+    nav a{margin-left:14px;color:var(--dark);font-weight:700}
+    .hero{display:grid;grid-template-columns:1fr 360px;gap:26px;align-items:center;padding:18px 0}
+    .hero h1{margin:0;font-size:34px}
+    .lead{color:var(--muted);margin-top:10px}
+    .card{background:var(--card);padding:16px;border-radius:var(--radius);box-shadow:0 8px 24px rgba(16,24,40,0.06)}
+    .selling{display:flex;gap:12px;margin-top:18px}
+    .selling .item{flex:1;padding:12px;border-radius:10px;background:linear-gradient(180deg,#fff,#fbfdff);border:1px solid rgba(15,23,36,0.03)}
+    .cta{display:flex;gap:10px;margin-top:16px}
+    .btn{background:var(--accent);color:#fff;padding:10px 14px;border-radius:10px;border:none;cursor:pointer;font-weight:800}
+    .btn.ghost{background:transparent;color:var(--dark);border:1px solid rgba(15,23,36,0.06)}
+    .small{font-size:13px;color:var(--muted)}
+    .comm-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin-top:16px}
+    .comm-card{padding:12px;border-radius:10px;background:linear-gradient(180deg,#fff,#fbfdff);border:1px solid rgba(15,23,36,0.03)}
+    .comm-card h4{margin:0 0 6px 0}
+    .modal-backdrop{position:fixed;inset:0;background:rgba(2,6,23,0.5);display:none;align-items:center;justify-content:center;padding:20px;z-index:50}
+    .modal{width:100%;max-width:900px;background:#fff;border-radius:12px;padding:18px;max-height:86vh;overflow:auto}
+    .two-col{display:grid;grid-template-columns:1fr 360px;gap:18px}
+    table{width:100%;border-collapse:collapse}
+    th,td{padding:8px 10px;border-bottom:1px solid #eef2f6;text-align:left}
+    footer{margin-top:28px;color:var(--muted);padding:18px 0;border-top:1px dashed rgba(15,23,36,0.04)}
+    @media (max-width:980px){.hero{grid-template-columns:1fr}.two-col{grid-template-columns:1fr}}
+    .badge{display:inline-block;padding:6px 8px;border-radius:999px;background:rgba(255,107,53,0.08);color:var(--accent);font-weight:800}
+    .docs-list a{display:block;padding:8px 10px;border-radius:8px;margin-bottom:8px;background:#fbfbfd;border:1px solid #f0f4f8}
+    code{background:#f6f8fa;padding:4px 6px;border-radius:6px;font-size:13px}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">
+        <div class="mark">SM</div>
+        <div>
+          <div style="font-weight:900">Spark MUN ’25</div>
+          <div class="small">Unite · Debate · Resolve — NCBA&E, Bahawalpur </div>
+        </div>
+      </div>
+      <nav aria-label="Main nav">
+        <a href="#about">About</a>
+        <a href="#committees">Committees</a>
+        <a href="#register">Register</a>
+        <a href="#schedule">Schedule</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <!-- HERO -->
+      <section class="hero">
+        <div>
+          <h1>Spark MUN ’25</h1>
+          <p class="lead">Unite · Debate · Resolve — 25–27 December 2025 · NCBA&E, Bahawalpur. Be a founding delegate.</p>
+
+          <div class="selling" aria-hidden>
+            <div class="item card">
+              <strong>Pakistani-focused committees</strong>
+              <p class="small">Real-world agendas rooted in Pakistan's political & social context.</p>
+            </div>
+            <div class="item card">
+              <strong>Beginner friendly</strong>
+              <p class="small">Full mentoring, workshops and chair support for new delegates.</p>
+            </div>
+            <div class="item card">
+              <strong>Inclusive delegation experience</strong>
+              <p class="small">Accessible participation, scholarships & an encouraging environment.</p>
+            </div>
+          </div>
+
+          <div class="cta">
+            <button class="btn" onclick="document.getElementById('register').scrollIntoView({behavior:'smooth'})">Register</button>
+            <a class="btn ghost" href="#committees">See Committees</a>
+          </div>
+
+          <div style="margin-top:16px">
+            <strong>Mission</strong>
+            <p class="small">To promote meaningful discourse on global and national issues by offering well-structured committees, expert chairing and comprehensive background guides.</p>
+            <strong>Vision</strong>
+            <p class="small">To inspire youth to embrace international cooperation, critical thinking and responsible leadership both within Pakistan and on the global stage.</p>
+          </div>
+        </div>
+
+        <aside>
+          <div class="card">
+            <div style="display:flex;justify-content:space-between;align-items:center">
+              <div>
+                <div class="small">Dates</div>
+                <div style="font-weight:900">25–27 December 2025</div>
+                <div class="small">Location: <strong>NCBA&E, Lahore</strong></div>
+              </div>
+              <div style="text-align:right">
+                <div class="badge">1st Edition</div>
+                <div class="small" style="margin-top:8px">Founding delegates shape our legacy</div>
+              </div>
+            </div>
+            <hr style="margin:12px 0">
+            <div>
+              <div class="small">Key Dates</div>
+              <ul class="small">
+                <li>Registration opens: Announced soon</li>
+                <li>Position paper deadline: Announced soon</li>
+                <li>Conference: 25–27 December 2025</li>
+              </ul>
+            </div>
+            <div style="margin-top:12px">
+              <a class="btn" href="#register">Register Now</a>
+              <a class="btn ghost" href="#contact" style="margin-left:8px">Contact</a>
+            </div>
+          </div>
+        </aside>
+      </section>
+
+      <!-- ABOUT -->
+      <section id="about" style="margin-top:18px">
+        <div class="two-col">
+          <div>
+            <div class="card">
+              <h3>Why attend — First edition</h3>
+              <ul class="small">
+                <li>Be a founding participant — help define the conference's identity and culture.</li>
+                <li>Greater leadership & award opportunities for founding delegates.</li>
+                <li>Network with national chairs, trainers and fellow delegates.</li>
+              </ul>
+            </div>
+            <div class="card" style="margin-top:12px">
+              <h4>Organising body</h4>
+              <p class="small">Spark MUN team at NCBA&E (student-led). Replace with your organising body details if needed.</p>
+            </div>
+          </div>
+
+          <aside>
+            <div class="card">
+              <h4>Contact</h4>
+              <div class="small">Email: <a href="mailto:SparkMUN@gmail.com">SparkMUN@gmail.com</a></div>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- COMMITTEES -->
+      <section id="committees" style="margin-top:22px">
+        <h3>Committees</h3>
+        <p class="small">Each committee contains Pakistan-relevant topics and will be chaired with beginner-friendly guidance.</p>
+
+        <div class="comm-grid">
+          <div class="comm-card">
+            <h4>UN Security Council (UNSC)</h4>
+            <p class="small">Regional security, peacekeeping and Pakistan's diplomatic role.</p>
+            <button class="btn" onclick="openModal('unsC')">Details</button>
+          </div>
+
+          <div class="comm-card">
+            <h4>Economic and Social Council (ECOSOC)</h4>
+            <p class="small">Sustainable development, economic recovery, CPEC and regional growth.</p>
+            <button class="btn" onclick="openModal('ecosoc')">Details</button>
+          </div>
+
+          <div class="comm-card">
+            <h4>Human Rights Council (HRC)</h4>
+            <p class="small">Digital rights, freedom of expression and minority protections.</p>
+            <button class="btn" onclick="openModal('hrc')">Details</button>
+          </div>
+
+          <div class="comm-card">
+            <h4>All-Pakistan Cabinet</h4>
+            <p class="small">National policy simulation: education, fiscal policy and youth employment.</p>
+            <button class="btn" onclick="openModal('cabinet')">Details</button>
+          </div>
+
+          <div class="comm-card">
+            <h4>Crisis Committee — Flood Relief Simulation</h4>
+            <p class="small">Humanitarian coordination, logistics and reconstruction planning.</p>
+            <button class="btn" onclick="openModal('crisis')">Details</button>
+          </div>
+
+          <div class="comm-card">
+            <h4>Press Corps</h4>
+            <p class="small">Student journalists covering proceedings, interviews and the conference newsletter.</p>
+            <button class="btn" onclick="openModal('press')">Details</button>
+          </div>
+        </div>
+
+        <div style="margin-top:12px" class="card">
+          <h4>Study guides</h4>
+          <p class="small">Upload your final PDFs to `/guides/` and update links below.</p>
+          <div class="docs-list">
+            <a href="/guides/UNSC-guide.pdf" download>UNSC — Background Guide (PDF)</a>
+            <a href="/guides/ECOSOC-guide.pdf" download>ECOSOC — Background Guide (PDF)</a>
+            <a href="/guides/HRC-guide.pdf" download>HRC — Background Guide (PDF)</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- REGISTRATION -->
+      <section id="register" style="margin-top:22px">
+        <h3>Registration</h3>
+        <div class="two-col">
+          <div>
+            <div class="card">
+              <h4>Types & Fees</h4>
+              <ul class="small">
+                <li><strong>Single Delegate</strong> — PKR 5,500</li>
+                <li><strong>Delegation (per delegate)</strong> — PKR 5,000</li>
+              </ul>
+
+              <h4 style="margin-top:8px">Payment method</h4>
+              <p class="small">Online payments only. Payment instructions will be provided after form submission (bank transfer / JazzCash / Easypaisa / card).</p>
+
+              <hr style="margin:12px 0">
+
+              <h4>Register</h4>
+              <p class="small">Embed a Google Form here (replace YOUR_GOOGLE_FORM_ID) or use Formspree. Example iframe placeholder below:</p>
+
+              <div style="max-width:900px;margin:12px 0">
+                <!-- Replace YOUR_GOOGLE_FORM_ID with your real Google Form ID -->
+                <iframe src="https://docs.google.com/forms/d/e/YOUR_GOOGLE_FORM_ID/viewform?embedded=true" width="100%" height="800" frameborder="0" marginheight="0" marginwidth="0">Loading…</iframe>
+              </div>
+
+              <p class="small">If you prefer a direct HTML form (Formspree) instead of Google Forms, paste the Formspree endpoint into your form action.</p>
+            </div>
+          </div>
+
+          <aside>
+            <div class="card">
+              <h4>Important notes</h4>
+              <p class="small">Position papers recommended for awards. Delegates with accessibility or financial needs may indicate them in the form.</p>
+              <h4 style="margin-top:8px">Refund policy</h4>
+              <p class="small">Full refund up to 14 days before conference; 50% within 7–13 days; none within 7 days. Customize as required.</p>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- SCHEDULE -->
+      <section id="schedule" style="margin-top:18px">
+        <h3>Basic day-wise timetable</h3>
+        <div class="card">
+          <table>
+            <thead><tr><th>Day</th><th>Key activities</th></tr></thead>
+            <tbody>
+              <tr><td>Day 1 — 25 Dec 2025</td><td>Opening ceremony · Full day committee sessions · Evening social</td></tr>
+              <tr><td>Day 2 — 26 Dec 2025</td><td>Full day committee sessions · Workshops · Evening social</td></tr>
+              <tr><td>Day 3 — 27 Dec 2025</td><td>Final committee sessions · Awards & closing ceremony · Dinner</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- LOGISTICS -->
+      <section id="logistics" style="margin-top:18px">
+        <h3>Accommodation & Logistics</h3>
+        <div class="card">
+          <h4>Venue</h4>
+          <p class="small">NCBA&E, Lahore — main auditorium and breakout rooms. Exact halls will be announced nearer the event.</p>
+          <h4 style="margin-top:8px">Medical & safety</h4>
+          <p class="small">On-site medical team and emergency contacts will be shared with registered delegates. Please indicate any medical needs in the registration form.</p>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section id="contact" style="margin-top:18px">
+        <h3>Contact</h3>
+        <div class="card">
+          <p class="small"><strong>Email:</strong> <a href="mailto:SparkMUN@gmail.com">SparkMUN@gmail.com</a></p>
+          <p class="small"><strong>Venue:</strong> NCBA&E, Lahore</p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap">
+        <div class="small">© Spark MUN ’25 — NCBA&E. All rights reserved.</div>
+        <div class="small">Designed for student organisers · <a href="#about">About</a></div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Committee modal + data -->
+  <div id="modalBackdrop" class="modal-backdrop" aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <header style="display:flex;justify-content:space-between;align-items:center">
+        <h3 id="modalTitle">Committee</h3>
+        <button onclick="closeModal()" style="background:transparent;border:none;font-size:20px;cursor:pointer">✕</button>
+      </header>
+      <div id="modalBody" style="margin-top:12px;color:var(--muted)"></div>
+    </div>
+  </div>
+
+  <script>
+    const committeeData = {
+      unsC: {
+        title:"United Nations Security Council (UNSC)",
+        html:`<p><strong>Committee description</strong><br>The UNSC debates regional peace and security, peacekeeping mandates and Pakistan's diplomatic strategies.</p>
+              <p><strong>Agenda</strong><ol><li>Addressing cross-border terrorism & regional cooperation</li><li>Peacekeeping mandates and rules of engagement</li></ol></p>
+              <p><strong>Chair</strong><br>Amb. Sara Khan — MUN trainer & International Relations graduate with experience in diplomacy training.</p>
+              <p><a href="/guides/UNSC-guide.pdf" download>Download UNSC guide (PDF)</a></p>`
+      },
+      ecosoc: {
+        title:"Economic and Social Council (ECOSOC)",
+        html:`<p><strong>Committee description</strong><br>ECOSOC addresses sustainable development, economic recovery and regional infrastructure projects.</p>
+              <p><strong>Agenda</strong><ol><li>Post-pandemic economic recovery strategies</li><li>Regional infrastructure & inclusive growth (CPEC context)</li></ol></p>
+              <p><strong>Chair</strong><br>Dr. Imran Ali — Economist & policy analyst focused on development.</p>
+              <p><a href="/guides/ECOSOC-guide.pdf" download>Download ECOSOC guide (PDF)</a></p>`
+      },
+      hrc: {
+        title:"Human Rights Council (HRC)",
+        html:`<p><strong>Committee description</strong><br>HRC debates protections for expression, privacy and minority rights in the digital era.</p>
+              <p><strong>Agenda</strong><ol><li>Freedom of expression & digital regulation</li><li>Protecting minority rights online</li></ol></p>
+              <p><strong>Chair</strong><br>Ms. Ayesha Raza — Human rights lawyer and advocate.</p>
+              <p><a href="/guides/HRC-guide.pdf" download>Download HRC guide (PDF)</a></p>`
+      },
+      cabinet: {
+        title:"All-Pakistan Cabinet",
+        html:`<p><strong>Committee description</strong><br>A national cabinet simulation where delegates represent ministers shaping education, fiscal and social policy.</p>
+              <p><strong>Agenda</strong><ol><li>National education reform & access</li><li>Fiscal policy for youth employment</li></ol></p>
+              <p><strong>Chair</strong><br>Mr. Bilal Qureshi — Policy advisor and education specialist.</p>
+              <p><a href="/guides/Cabinet-guide.pdf" download>Download Cabinet guide (PDF)</a></p>`
+      },
+      crisis: {
+        title:"Crisis Committee — Flood Relief",
+        html:`<p><strong>Committee description</strong><br>Simulation of an unfolding flood crisis: logistics, aid coordination, shelter and reconstruction.</p>
+              <p><strong>Agenda</strong><ol><li>Immediate humanitarian response & supply coordination</li><li>Long-term resilience & reconstruction planning</li></ol></p>
+              <p><strong>Chair</strong><br>Ms. Farah Zaman — Humanitarian response coordinator with field experience.</p>
+              <p><a href="/guides/Crisis-guide.pdf" download>Download Crisis guide (PDF)</a></p>`
+      },
+      press: {
+        title:"Press Corps",
+        html:`<p><strong>Committee description</strong><br>Student journalists cover committees, produce briefs, and interview delegates.</p>
+              <p><strong>Goals</strong><br>Ethical reporting, timely coverage and a conference newsletter.</p>
+              <p><strong>Editor</strong><br>Aliya Mansoor — Student journalist & media educator.</p>
+              <p><a href="/guides/Press-guide.pdf" download>Download Press guide (PDF)</a></p>`
+      }
+    };
+
+    function openModal(id){
+      const d = committeeData[id];
+      if(!d) return;
+      document.getElementById('modalTitle').innerText = d.title;
+      document.getElementById('modalBody').innerHTML = d.html;
+      const b = document.getElementById('modalBackdrop');
+      b.style.display = 'flex'; b.setAttribute('aria-hidden','false');
+      document.body.style.overflow = 'hidden';
+    }
+    function closeModal(){
+      const b = document.getElementById('modalBackdrop');
+      b.style.display = 'none'; b.setAttribute('aria-hidden','true');
+      document.getElementById('modalTitle').innerText = 'Committee';
+      document.getElementById('modalBody').innerHTML = '';
+      document.body.style.overflow = '';
+    }
+    document.getElementById('modalBackdrop').addEventListener('click', function(e){
+      if(e.target === this) closeModal();
+    });
+    window.addEventListener('keydown', (e)=>{ if(e.key==='Escape') closeModal(); });
+  </script>
+</body>
+</html>
